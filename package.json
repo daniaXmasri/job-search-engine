@@ -2,12 +2,14 @@
   "name": "job-search-engine",
   "version": "0.1.0",
   "private": true,
-  "type" : "module",
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "setup": "node scripts/create-db.mjs && node scripts/import.mjs && node scripts/extend.mjs && node scripts/build-index.mjs",
+    "build-index": "node scripts/build-index.mjs"
   },
   "dependencies": {
     "csv-parse": "^7.0.3",
